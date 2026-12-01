@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160">
+  <title>Amber emblem on transparency</title>
+  <circle cx="120" cy="80" r="47" fill="#d99220" opacity=".34"/>
+  <circle cx="120" cy="80" r="38" fill="#f3af3d"/>
+  <path d="M120 48l9 23 24 9-24 9-9 23-9-23-24-9 24-9z" fill="#401b09"/>
+</svg>
