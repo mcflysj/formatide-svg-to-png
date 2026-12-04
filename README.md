@@ -67,6 +67,8 @@ The [Formatide homepage](https://formatide.com/) opens an image canvas. Stack sc
 
 The photo-to-PDF tools offer previews, ordering, 1/2/4 photos per page and A4 / Letter / Match image layouts. HEIC support targets supported primary still photos. The data tools handle UTF-8 CSV and flat JSON object arrays, with delimiter options and controls for IDs, columns and formula protection. Read each tool's page for its own limits and supported inputs.
 
+[Compare an original screenshot and a 50 KB JPG export](https://mcflysj.github.io/formatide-svg-to-png/screenshot-under-50kb.html). Both example files are available to download.
+
 ## Run locally
 
 Use Node.js 24 or newer:

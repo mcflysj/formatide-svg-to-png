@@ -2,3 +2,15 @@
 @media(min-width:1150px){.workspace{max-width:1064px}}@media(max-width:700px){.wrap{padding-inline:20px}.header{height:75px}.brand{font-size:21px}.mark{width:29px;height:29px;font-size:23px}nav{gap:16px;font-size:10px}.hero{padding-block:25px 32px}h1{font-size:38px;letter-spacing:-1.6px}.intro{font-size:14px}.desktop{display:none}.benefits{font-size:10px;gap:16px;flex-wrap:wrap}.workspace{margin-inline:15px;padding:0}.workspace-grid{grid-template-columns:1fr}.preview-column{border-right:0;border-bottom:1px solid var(--line);padding:20px}.preview-canvas{min-height:220px;height:240px}.preview-canvas img{max-height:200px}.controls{padding:20px}.preview-heading{margin-bottom:12px}.source-panel,.demo-limits{padding-inline:20px}.notes{grid-template-columns:1fr;gap:27px;padding-block:40px}.notes h2{margin:8px 0}.notes p{margin:0}.tool-links{grid-template-columns:repeat(2,minmax(0,1fr))}.section-title h2,.faq h2{font-size:24px}footer{gap:15px}.header nav a:first-child{display:none}}
 
 .hero-tool-link{max-width:720px;margin:18px auto 0;font-size:12px;line-height:1.8;color:var(--muted)}
+
+.comparison-page{max-width:940px;padding-bottom:48px}
+.comparison-page h1{font-size:clamp(32px,6vw,54px)}
+.comparison-page>p:last-child{line-height:1.7}
+.comparison-controls{min-inline-size:0;margin:28px 0 36px;padding:16px 16px 0;border:1px solid var(--line);border-radius:12px;background:var(--white)}
+.comparison-controls legend{font-weight:650}
+.comparison-controls label{display:inline-block;margin:0 14px 10px 3px;cursor:pointer}
+.comparison-files figure{display:none;margin:8px auto 0}
+#preview-original:checked~.comparison-files .comparison-original,
+#preview-jpg:checked~.comparison-files .comparison-jpg{display:block}
+.comparison-files img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.comparison-files figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 0;color:var(--muted);font-size:14px}
