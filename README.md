@@ -61,7 +61,7 @@ The [Formatide homepage](https://formatide.com/) opens an image canvas. Stack sc
 | SVG exports | [SVG to PNG](https://formatide.com/svg-to-png), [SVG to JPG](https://formatide.com/svg-to-jpg), [SVG to WebP](https://formatide.com/svg-to-webp), [SVG to ICO](https://formatide.com/svg-to-ico) |
 | Images to JPG | [JFIF to JPG](https://formatide.com/jfif-to-jpg), [AVIF to JPG](https://formatide.com/avif-to-jpg), [WebP to JPG](https://formatide.com/webp-to-jpg), [PNG to JPG](https://formatide.com/png-to-jpg), [HEIC to JPG](https://formatide.com/heic-to-jpg) |
 | Photo projects | [Image canvas](https://formatide.com/), [Seamless carousel maker](https://formatide.com/seamless-carousel-maker) · [Three-slide export example](docs/check-a-carousel-before-publishing.md) · [Card-pair JPG size example](docs/jpg-size-for-card-pair.md) |
-| PDF files | [PDF tools](https://formatide.com/file-tools) |
+| PDF files | [PDF tools](https://formatide.com/file-tools) · [Extract selected pages or split by range](docs/extract-pdf-pages-by-range.md) |
 | Photos to PDF | [JPG to PDF](https://formatide.com/jpg-to-pdf), [HEIC to PDF](https://formatide.com/heic-to-pdf) |
 | Structured data | [CSV to JSON](https://formatide.com/csv-to-json), [JSON to CSV](https://formatide.com/json-to-csv) |
 
