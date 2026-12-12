@@ -63,7 +63,7 @@ The [Formatide homepage](https://formatide.com/) opens an image canvas. Stack sc
 | Photo projects | [Image canvas](https://formatide.com/), [Seamless carousel maker](https://formatide.com/seamless-carousel-maker) · [Three-slide export example](docs/check-a-carousel-before-publishing.md) · [Card-pair JPG size example](docs/jpg-size-for-card-pair.md) |
 | PDF files | [PDF tools](https://formatide.com/file-tools) · [Extract selected pages or split by range](docs/extract-pdf-pages-by-range.md) · [Check a redacted PDF](docs/check-pdf-redaction.md) |
 | Photo privacy | [EXIF & GPS Metadata Remover](https://formatide.com/exif-remover) · [JPEG before-and-after example](docs/check-photo-location-before-sharing.md) |
-| Photos to PDF | [JPG to PDF](https://formatide.com/jpg-to-pdf), [HEIC to PDF](https://formatide.com/heic-to-pdf) |
+| Photos to PDF | [JPG to PDF](https://formatide.com/jpg-to-pdf), [HEIC to PDF](https://formatide.com/heic-to-pdf) · [Put four photos on each A4 page](docs/four-photos-per-pdf-page.md) |
 | Structured data | [CSV to JSON](https://formatide.com/csv-to-json), [JSON to CSV](https://formatide.com/json-to-csv) |
 
 The photo-to-PDF tools offer previews, ordering, 1/2/4 photos per page and A4 / Letter / Match image layouts. HEIC support targets supported primary still photos. The data tools handle UTF-8 CSV and flat JSON object arrays, with delimiter options and controls for IDs, columns and formula protection. Read each tool's page for its own limits and supported inputs.
